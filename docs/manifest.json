@@ -1,0 +1,114 @@
+{
+  "version": "1.0",
+  "date": "2026-12-20",
+  "chapters": 20,
+  "coverIcon": "assets/blackbook.svg",
+  "contentsEntries": 20,
+  "hanCharacters": 13001,
+  "figures": 20,
+  "prompts": 23,
+  "sourceUrls": 35,
+  "htmlBytes": 672287,
+  "sections": [
+    {
+      "title": "第一次使用 ChatGPT",
+      "id": "task-1",
+      "file": "01.md"
+    },
+    {
+      "title": "写清任务，选合适的模型",
+      "id": "task-2",
+      "file": "02.md"
+    },
+    {
+      "title": "追问、改写和分支对话",
+      "id": "task-3",
+      "file": "03.md"
+    },
+    {
+      "title": "找回、归档和删除聊天",
+      "id": "task-4",
+      "file": "04.md"
+    },
+    {
+      "title": "临时聊天与分享范围",
+      "id": "task-5",
+      "file": "05.md"
+    },
+    {
+      "title": "从会议速记整理分工",
+      "id": "task-6",
+      "file": "06.md"
+    },
+    {
+      "title": "核算交换台的唱片库存",
+      "id": "task-7",
+      "file": "07.md"
+    },
+    {
+      "title": "看懂导览图里的箭头",
+      "id": "task-8",
+      "file": "08.md"
+    },
+    {
+      "title": "用网页搜索核查公告",
+      "id": "task-9",
+      "file": "09.md"
+    },
+    {
+      "title": "用深度研究比较方案",
+      "id": "task-10",
+      "file": "10.md"
+    },
+    {
+      "title": "做一份可编辑的工作单",
+      "id": "task-11",
+      "file": "11.md"
+    },
+    {
+      "title": "生成宣传图，修改局部",
+      "id": "task-12",
+      "file": "12.md"
+    },
+    {
+      "title": "用语音讲解和共享画面",
+      "id": "task-13",
+      "file": "13.md"
+    },
+    {
+      "title": "让学习模式一次问一题",
+      "id": "task-14",
+      "file": "14.md"
+    },
+    {
+      "title": "设置偏好，检查记忆",
+      "id": "task-15",
+      "file": "15.md"
+    },
+    {
+      "title": "用项目整理长期工作",
+      "id": "task-16",
+      "file": "16.md"
+    },
+    {
+      "title": "旧 GPT 停用后怎样接续",
+      "id": "task-17",
+      "file": "17.md"
+    },
+    {
+      "title": "关联应用，管理授权",
+      "id": "task-18",
+      "file": "18.md"
+    },
+    {
+      "title": "安排与暂停定时任务",
+      "id": "task-19",
+      "file": "19.md"
+    },
+    {
+      "title": "工具不见了，怎样排查",
+      "id": "task-20",
+      "file": "20.md"
+    }
+  ]
+}
