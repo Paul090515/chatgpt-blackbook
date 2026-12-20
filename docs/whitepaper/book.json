@@ -1,0 +1,377 @@
+{
+  "title": "Open AI白皮书",
+  "subtitle": "ChatGPT 与 Codex 使用指南",
+  "version": "1.0",
+  "checkedAt": "2026-12-20",
+  "chapters": [
+    {
+      "product": "ChatGPT",
+      "number": "01",
+      "title": "第一次使用 ChatGPT",
+      "subtitle": "从官网或应用进入，完成一次能核对的提问",
+      "group": "提问与隐私",
+      "file": "chatgpt-01.md",
+      "id": "task-1"
+    },
+    {
+      "product": "ChatGPT",
+      "number": "02",
+      "title": "写清任务，选合适的模型",
+      "subtitle": "用同一份招募稿试出哪种回答更有用",
+      "group": "提问与隐私",
+      "file": "chatgpt-02.md",
+      "id": "task-2"
+    },
+    {
+      "product": "ChatGPT",
+      "number": "03",
+      "title": "追问、改写和分支对话",
+      "subtitle": "保留原稿，分别试正式版和口语版",
+      "group": "提问与隐私",
+      "file": "chatgpt-03.md",
+      "id": "task-3"
+    },
+    {
+      "product": "ChatGPT",
+      "number": "04",
+      "title": "找回、归档和删除聊天",
+      "subtitle": "整理侧栏时，给重要的原始资料留个副本",
+      "group": "提问与隐私",
+      "file": "chatgpt-04.md",
+      "id": "task-4"
+    },
+    {
+      "product": "ChatGPT",
+      "number": "05",
+      "title": "临时聊天与分享范围",
+      "subtitle": "分清聊天留存、模型改进和链接权限",
+      "group": "提问与隐私",
+      "file": "chatgpt-05.md",
+      "id": "task-5"
+    },
+    {
+      "product": "ChatGPT",
+      "number": "06",
+      "title": "从会议速记整理分工",
+      "subtitle": "实操一　确认承诺、期限和未认领的事项",
+      "group": "实操与查证",
+      "file": "chatgpt-06.md",
+      "id": "task-6"
+    },
+    {
+      "product": "ChatGPT",
+      "number": "07",
+      "title": "核算交换台的唱片库存",
+      "subtitle": "实操二　识别重复和撤销，逐笔核对结余",
+      "group": "实操与查证",
+      "file": "chatgpt-07.md",
+      "id": "task-7"
+    },
+    {
+      "product": "ChatGPT",
+      "number": "08",
+      "title": "看懂导览图里的箭头",
+      "subtitle": "实操三　给三类访客各写一条参观路线",
+      "group": "实操与查证",
+      "file": "chatgpt-08.md",
+      "id": "task-8"
+    },
+    {
+      "product": "ChatGPT",
+      "number": "09",
+      "title": "用网页搜索核查公告",
+      "subtitle": "看清活动日期、主办方和原文里的限定词",
+      "group": "实操与查证",
+      "file": "chatgpt-09.md",
+      "id": "task-9"
+    },
+    {
+      "product": "ChatGPT",
+      "number": "10",
+      "title": "用深度研究比较方案",
+      "subtitle": "把三家主办方的规则放到同一张表里",
+      "group": "实操与查证",
+      "file": "chatgpt-10.md",
+      "id": "task-10"
+    },
+    {
+      "product": "ChatGPT",
+      "number": "11",
+      "title": "做一份可编辑的工作单",
+      "subtitle": "指定 Word 格式，改一段并检查下载文件",
+      "group": "创作与学习",
+      "file": "chatgpt-11.md",
+      "id": "task-11"
+    },
+    {
+      "product": "ChatGPT",
+      "number": "12",
+      "title": "生成宣传图，修改局部",
+      "subtitle": "先给标题留出空间，再改画面里的一个元素",
+      "group": "创作与学习",
+      "file": "chatgpt-12.md",
+      "id": "task-12"
+    },
+    {
+      "product": "ChatGPT",
+      "number": "13",
+      "title": "用语音讲解和共享画面",
+      "subtitle": "练习口述规则，控制手机上展示的内容",
+      "group": "创作与学习",
+      "file": "chatgpt-13.md",
+      "id": "task-13"
+    },
+    {
+      "product": "ChatGPT",
+      "number": "14",
+      "title": "让学习模式一次问一题",
+      "subtitle": "用两道题学会从原始记录判断唱片状态",
+      "group": "创作与学习",
+      "file": "chatgpt-14.md",
+      "id": "task-14"
+    },
+    {
+      "product": "ChatGPT",
+      "number": "15",
+      "title": "设置偏好，检查记忆",
+      "subtitle": "什么时候写自定义指令，什么时候清理记忆",
+      "group": "创作与学习",
+      "file": "chatgpt-15.md",
+      "id": "task-15"
+    },
+    {
+      "product": "ChatGPT",
+      "number": "16",
+      "title": "用项目整理长期工作",
+      "subtitle": "让规则、文件和多个讨论各有位置",
+      "group": "项目与工具",
+      "file": "chatgpt-16.md",
+      "id": "task-16"
+    },
+    {
+      "product": "ChatGPT",
+      "number": "17",
+      "title": "旧 GPT 停用后怎样接续",
+      "subtitle": "把自己保留的规则放进项目，按需查看插件",
+      "group": "项目与工具",
+      "file": "chatgpt-17.md",
+      "id": "task-17"
+    },
+    {
+      "product": "ChatGPT",
+      "number": "18",
+      "title": "关联应用，管理授权",
+      "subtitle": "分清能访问哪些内容和操作前是否询问",
+      "group": "项目与工具",
+      "file": "chatgpt-18.md",
+      "id": "task-18"
+    },
+    {
+      "product": "ChatGPT",
+      "number": "19",
+      "title": "安排与暂停定时任务",
+      "subtitle": "先验证一次，再创建每周提醒",
+      "group": "项目与工具",
+      "file": "chatgpt-19.md",
+      "id": "task-19"
+    },
+    {
+      "product": "ChatGPT",
+      "number": "20",
+      "title": "工具不见了，怎样排查",
+      "subtitle": "用小样本区分账号、文件、额度和服务问题",
+      "group": "项目与工具",
+      "file": "chatgpt-20.md",
+      "id": "task-20"
+    },
+    {
+      "product": "联合作业",
+      "number": "＋",
+      "title": "六张唱片，怎样算两遍",
+      "subtitle": "把 ChatGPT 整理的规则交给 Codex，用一条错记录验证结果",
+      "group": "从规则到程序",
+      "file": "joint.md",
+      "id": "joint"
+    },
+    {
+      "product": "Codex",
+      "number": "01",
+      "title": "从哪里打开 Codex",
+      "subtitle": "按文件位置选桌面端、CLI、IDE 或云端",
+      "group": "第一次使用",
+      "file": "codex-01.md",
+      "id": "codex-1"
+    },
+    {
+      "product": "Codex",
+      "number": "02",
+      "title": "选对项目文件夹",
+      "subtitle": "只列文件，检查你和 Codex 看到的是否一致",
+      "group": "第一次使用",
+      "file": "codex-02.md",
+      "id": "codex-2"
+    },
+    {
+      "product": "Codex",
+      "number": "03",
+      "title": "写出能验收的指令",
+      "subtitle": "用一份读书会简报练习先计划、再动手",
+      "group": "第一次使用",
+      "file": "codex-03.md",
+      "id": "codex-3"
+    },
+    {
+      "product": "Codex",
+      "number": "04",
+      "title": "看懂权限请求",
+      "subtitle": "决定一次操作能否继续，学会拒绝和收窄范围",
+      "group": "第一次使用",
+      "file": "codex-04.md",
+      "id": "codex-4"
+    },
+    {
+      "product": "Codex",
+      "number": "05",
+      "title": "接着上次的任务做",
+      "subtitle": "找回会话，给下一次修改留一份交接摘要",
+      "group": "第一次使用",
+      "file": "codex-05.md",
+      "id": "codex-5"
+    },
+    {
+      "product": "Codex",
+      "number": "06",
+      "title": "修好手机上的活动页",
+      "subtitle": "复现横向滚动，保留原文，检查不同屏幕",
+      "group": "跟着案例动手",
+      "file": "codex-06.md",
+      "id": "codex-6"
+    },
+    {
+      "product": "Codex",
+      "number": "07",
+      "title": "核对八条预约记录",
+      "subtitle": "先去重，再统计确认数和缺失值",
+      "group": "跟着案例动手",
+      "file": "codex-07.md",
+      "id": "codex-7"
+    },
+    {
+      "product": "Codex",
+      "number": "08",
+      "title": "查清免运费的临界值",
+      "subtitle": "用五个输入复现错误，再用测试守住规则",
+      "group": "跟着案例动手",
+      "file": "codex-08.md",
+      "id": "codex-8"
+    },
+    {
+      "product": "Codex",
+      "number": "09",
+      "title": "审查一次代码修改",
+      "subtitle": "把问题写成其他人也能重现的报告",
+      "group": "跟着案例动手",
+      "file": "codex-09.md",
+      "id": "codex-9"
+    },
+    {
+      "product": "Codex",
+      "number": "10",
+      "title": "发布到 GitHub Pages",
+      "subtitle": "分清仓库地址与阅读地址，做一次匿名访问",
+      "group": "跟着案例动手",
+      "file": "codex-10.md",
+      "id": "codex-10"
+    },
+    {
+      "product": "Codex",
+      "number": "11",
+      "title": "从终端启动 CLI",
+      "subtitle": "进入正确的目录，运行检查，再恢复会话",
+      "group": "开发工具与项目约定",
+      "file": "codex-11.md",
+      "id": "codex-11"
+    },
+    {
+      "product": "Codex",
+      "number": "12",
+      "title": "在编辑器里看差异",
+      "subtitle": "从选中的几行代码开始，检查改动范围",
+      "group": "开发工具与项目约定",
+      "file": "codex-12.md",
+      "id": "codex-12"
+    },
+    {
+      "product": "Codex",
+      "number": "13",
+      "title": "写好 AGENTS.md",
+      "subtitle": "给整个项目和子目录留下一致的工作约定",
+      "group": "开发工具与项目约定",
+      "file": "codex-13.md",
+      "id": "codex-13"
+    },
+    {
+      "product": "Codex",
+      "number": "14",
+      "title": "把固定流程写成技能",
+      "subtitle": "用 SKILL.md 保存可复用的周报整理步骤",
+      "group": "开发工具与项目约定",
+      "file": "codex-14.md",
+      "id": "codex-14"
+    },
+    {
+      "product": "Codex",
+      "number": "15",
+      "title": "连接插件与 MCP",
+      "subtitle": "判断何时需要外部工具，先用只读任务验证",
+      "group": "开发工具与项目约定",
+      "file": "codex-15.md",
+      "id": "codex-15"
+    },
+    {
+      "product": "Codex",
+      "number": "16",
+      "title": "用工作树试另一版",
+      "subtitle": "在单独的工作目录验收改动，再决定如何取回",
+      "group": "并行工作与日常维护",
+      "file": "codex-16.md",
+      "id": "codex-16"
+    },
+    {
+      "product": "Codex",
+      "number": "17",
+      "title": "让多个代理分工",
+      "subtitle": "划清文件范围，合在一起再验证一次",
+      "group": "并行工作与日常维护",
+      "file": "codex-17.md",
+      "id": "codex-17"
+    },
+    {
+      "product": "Codex",
+      "number": "18",
+      "title": "安排每周自动检查",
+      "subtitle": "先手动试跑，确认时区、环境和防重复规则",
+      "group": "并行工作与日常维护",
+      "file": "codex-18.md",
+      "id": "codex-18"
+    },
+    {
+      "product": "Codex",
+      "number": "19",
+      "title": "选择模型和查看用量",
+      "subtitle": "按任务难度调整，分清套餐和 API 计费",
+      "group": "并行工作与日常维护",
+      "file": "codex-19.md",
+      "id": "codex-19"
+    },
+    {
+      "product": "Codex",
+      "number": "20",
+      "title": "任务卡住了怎么办",
+      "subtitle": "按登录、路径、工具和测试结果逐步排查",
+      "group": "并行工作与日常维护",
+      "file": "codex-20.md",
+      "id": "codex-20"
+    }
+  ]
+}
