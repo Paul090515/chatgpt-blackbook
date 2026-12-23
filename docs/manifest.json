@@ -2,13 +2,13 @@
   "version": "1.0",
   "date": "2026-12-20",
   "chapters": 20,
-  "coverIcon": "assets/blackbook.svg",
+  "coverIcon": "assets/brand.svg",
   "contentsEntries": 20,
-  "hanCharacters": 13001,
+  "hanCharacters": 13003,
   "figures": 20,
   "prompts": 23,
   "sourceUrls": 35,
-  "htmlBytes": 672287,
+  "htmlBytes": 684656,
   "sections": [
     {
       "title": "第一次使用 ChatGPT",

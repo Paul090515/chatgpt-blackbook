@@ -5,7 +5,7 @@ const get=n=>fs.readFileSync(p.resolve(root,n),'utf8').trim();
  const browser=await chromium.launch({...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{}),headless:true,args:['--disable-background-networking','--disable-sync','--no-first-run']});
  try {
  const page=await browser.newPage({viewport:{width:1120,height:1200},offline:true});
- await page.goto(pathToFileURL(p.join(root,'index.html')).href);
+ await page.goto(pathToFileURL(p.join(root,'ChatGPT使用说明黑皮书.html')).href);
  const book=JSON.parse(get('book.json')),manifest=JSON.parse(get('manifest.json'));
  const materials=['06-筹备会速记.txt','07-唱片流水.csv','08-交换会导览图.png'].map(f=>f.endsWith('.png')?get('assets/route.svg'):get('practice/'+f));
  const report=await page.evaluate(async({book,manifest,materials,style})=>{

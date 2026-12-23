@@ -1,5 +1,7 @@
 # ChatGPT 使用说明黑皮书
 
+<img src="assets/brand.svg" alt="ChatGPT 图标" width="88" height="88">
+
 初版 · 1.0 · 网页 · 桌面 · 手机 · 2026 年 12 月 20 日核查
 
 ## 准备一场唱片交换会

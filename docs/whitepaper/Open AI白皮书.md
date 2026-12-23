@@ -1,5 +1,7 @@
 # Open AI白皮书
 
+<img src="assets/brand.svg" alt="OpenAI 图标" width="88" height="88">
+
 ChatGPT 与 Codex 使用指南　/　合订版 1.0　/　2026 年 12 月 20 日
 
 在唱片交换会上，志愿者发现库存少了两张。该先解释表里的重复记录，还是先写一个查重程序？本书从这张表出发，演示怎样在 ChatGPT 里核实规则，怎样在 Codex 里把规则写进程序，再故意改错一个数字，看看程序能不能拦住它。

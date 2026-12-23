@@ -10,7 +10,7 @@ const get=n=>fs.readFileSync(p.resolve(root,n),'utf8').trim();
  const materials=[['06-筹备会速记.txt','07-唱片流水.csv','08-交换会导览图.png'],['06-活动页.html','07-预约变更.csv','08-运费规则.py']].map((files,i)=>files.map(f=>[f,f.endsWith('.png')?get('assets/chatgpt-08.svg'):get('practice/'+['chatgpt','codex'][i]+'/'+f)]));
  const report=await page.evaluate(async({book,manifest,materials,style})=>{
   const $=s=>document.querySelector(s),el=(name,c,html='')=>{let t=document.createElement(name);t.className=c;t.innerHTML=html;return t};
-  const icon=$('.cover-icon').src,chapters=[...document.querySelectorAll('article.chapter')],answers=[...document.querySelectorAll('details')].map(t=>t.innerHTML.replaceAll('summary>','h3>'));
+  const icon=$('.cover-icon').src,brand=$('.product-brand-icon').src,chapters=[...document.querySelectorAll('article.chapter')],answers=[...document.querySelectorAll('details')].map(t=>t.innerHTML.replaceAll('summary>','h3>'));
   document.head.querySelector('style').textContent=style;document.body.replaceChildren();
   const pn=n=>String(n).padStart(2,'0');
   let num=0;
@@ -21,7 +21,7 @@ const get=n=>fs.readFileSync(p.resolve(root,n),'utf8').trim();
    document.body.append(s);return s;
   }
   const cv=sheet('cover');
-  cv.innerHTML=`<div class="cap"><span>独立使用指南　/　FIELD GUIDE</span><b>1.0</b></div><h1>Open AI<br><strong>白皮书</strong></h1><p>ChatGPT 与 Codex 使用指南</p><img alt="从一张黑胶唱片到一份检查程序" src="${icon}"><div class="cstat"><span>40 篇教程 + 1 篇联合作业</span><span>48 段指令</span><span>6 组练习与答案</span></div><div class="cbot"><span>网页　/　桌面　/　手机　/　命令行</span><span>2026 年 12 月 20 日　 ·　合订版</span></div>`;
+  cv.innerHTML=`<div class="cap"><span>独立使用指南　/　FIELD GUIDE</span><b>1.0</b></div><img class="brand-logo" alt="" src="${brand}"><h1>Open AI<br><strong>白皮书</strong></h1><p>ChatGPT 与 Codex 使用指南</p><img alt="从一张黑胶唱片到一份检查程序" src="${icon}"><div class="cstat"><span>40 篇教程 + 1 篇联合作业</span><span>48 段指令</span><span>6 组练习与答案</span></div><div class="cbot"><span>网页　/　桌面　/　手机　/　命令行</span><span>2026 年 12 月 20 日　 ·　合订版</span></div>`;
   const start=sheet('toc routes','全书导航　/　START HERE');start.id='toc';
   start.insertAdjacentHTML('beforeend',`<h2>先看手上有什么</h2><p>如果手里只有一段含糊的会议速记，先读上篇，分清谁答应了什么。如果已经有一份要改的文件，直接翻到下篇，选对目录，约定检查办法。</p>
   <div class="jumps"><a href="#chat-nav"><strong>03　上篇 · ChatGPT 目录</strong><small>提问、研究、写作、读图和项目</small></a><a href="#code-nav"><strong>04　下篇 · Codex 目录</strong><small>工作目录、权限、测试与发布</small></a></div>
@@ -96,7 +96,7 @@ const get=n=>fs.readFileSync(p.resolve(root,n),'utf8').trim();
     if(s.scrollWidth>s.clientWidth+1||outside.length)bad.push([i+1,...outside.map(el=>el.className+' '+el.offsetHeight)]);
   }
   return {stats,bad,pages:num,images:document.images.length};
- },{book,manifest,materials,style:get('scripts/print.css')});
+ },{book,manifest,materials,style:get('scripts/print.css'),brand:await page.locator('.product-brand-icon').getAttribute('src')});
  console.log(JSON.stringify(report));if(report.pages!==90||report.bad.length)throw Error('Print overflow');
  await page.pdf({path:p.join(root,'Open AI白皮书.pdf'),preferCSSPageSize:true,printBackground:true,tagged:true,outline:true,margin:{top:'0',left:'0',right:'0',bottom:'0'}});
  }finally{await browser.close()}
